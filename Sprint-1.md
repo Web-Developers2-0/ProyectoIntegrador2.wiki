@@ -19,3 +19,6 @@
 4. Crear un superusuario para poder realizar un CRUD utilizando la herramienta Admin de Django.
 5. Logra configurar la conexión al motor de base de datos a usar.
 6. Logra informar las credenciales de acceso del superusuario.
+
+## Registro de Ceremonias actualizado:
+* https://docs.google.com/document/d/1NsqsSH8VUzVKMvltRijQ6uUFr5Jamaxt0znUh3jaipU/edit
