@@ -20,5 +20,5 @@
 5. Logra configurar la conexión al motor de base de datos a usar.
 6. Logra informar las credenciales de acceso del superusuario.
 
-## Registro de Ceremonias actualizado:
+## Registro de Ceremonias - Sprint 1 actualizado:
 * https://docs.google.com/document/d/1NsqsSH8VUzVKMvltRijQ6uUFr5Jamaxt0znUh3jaipU/edit
