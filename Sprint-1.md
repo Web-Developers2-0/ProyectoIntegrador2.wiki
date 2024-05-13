@@ -22,3 +22,6 @@
 
 ## Registro de Ceremonias - Sprint 1 actualizado:
 * https://docs.google.com/document/d/1NsqsSH8VUzVKMvltRijQ6uUFr5Jamaxt0znUh3jaipU/edit
+
+## Documento IEE830
+https://docs.google.com/document/d/1OTZqcQ7kBufLyFaoEgPfZDuX9d0T4nI3xecdMYuw5TU/edit
