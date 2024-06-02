@@ -24,7 +24,7 @@
 https://docs.google.com/spreadsheets/d/1noikN_qpEf7B_wXqPeWWd4CgExpNJni1/edit#gid=265374846
 
 ## Registro de Ceremonias - Sprint 1 actualizado:
-* https://docs.google.com/document/d/1NsqsSH8VUzVKMvltRijQ6uUFr5Jamaxt0znUh3jaipU/edit
+https://docs.google.com/document/d/1EbLCD0QKpycwQkwwF-oFNhX05mvtBYq3jJuiGqqN23g/edit?usp=sharing
 
 ## Documento IEE830
-https://docs.google.com/document/d/1EbLCD0QKpycwQkwwF-oFNhX05mvtBYq3jJuiGqqN23g/edit?usp=sharing
+https://docs.google.com/document/d/1OTZqcQ7kBufLyFaoEgPfZDuX9d0T4nI3xecdMYuw5TU/edit
