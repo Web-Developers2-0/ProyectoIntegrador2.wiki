@@ -7,8 +7,6 @@
 
 ## Backend
 
-IMPLEMENTACIÓN BACKEND
-
 1. Creación de una Apis Rest:
 - Manipular los productos (alta, baja, modificación, lectura, listar).
 - El permitir el funcionamiento del carrito de compras.
