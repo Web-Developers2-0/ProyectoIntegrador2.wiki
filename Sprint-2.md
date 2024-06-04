@@ -17,7 +17,7 @@
 [https://docs.google.com/spreadsheets/d/1noikN_qpEf7B_wXqPeWWd4CgExpNJni1/edit#gid=265374846](https://docs.google.com/spreadsheets/d/1noikN_qpEf7B_wXqPeWWd4CgExpNJni1/edit#gid=265374846)
 
 ## Registro de Ceremonias - Sprint 2
-[https://docs.google.com/document/d/1EbLCD0QKpycwQkwwF-oFNhX05mvtBYq3jJuiGqqN23g/edit?usp=sharing](https://docs.google.com/document/d/1EbLCD0QKpycwQkwwF-oFNhX05mvtBYq3jJuiGqqN23g/edit?usp=sharing)
+https://docs.google.com/document/d/1UC_FuSv1n1P16eYNMQ1mluYMLfHzPdqoVIcaXPgO6H8/edit?usp=sharing
 
 ## Documento IEE830
 [https://docs.google.com/document/d/1OTZqcQ7kBufLyFaoEgPfZDuX9d0T4nI3xecdMYuw5TU/edit](https://docs.google.com/document/d/1OTZqcQ7kBufLyFaoEgPfZDuX9d0T4nI3xecdMYuw5TU/edit)
